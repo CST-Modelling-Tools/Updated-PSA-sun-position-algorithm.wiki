@@ -8,7 +8,7 @@ Because the basis of the PSA and the Updated PSA algorithms are astronomical equ
 
 The figure below compares the difference in accuracy and precision of the origina PSA algorith and the Updated PSA algorithm for the period 1 September 2022 to 31 December 2050. As expected, the perfomance in that time interval of the Updated PSA algorithm is superior to the Original PSA Algorithm, since the later is being used outside the time interval for which it was optimized.
 
-
+![](https://www.dropbox.com/s/be1em9ookjmf5jq/Algorithm%20comparison.png?dl=0)
 
 If you are already using the PSA algorithm, the transition to the Updated PSA algorithm, will increase the accuracy and precision of your sun position estimates, and only requires a change in the numerical values of the parameters of the algorithm.
 
